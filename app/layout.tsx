@@ -1,23 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "VoltPro Electrical | Licensed Electrician Ahmedabad | Solar Installation Gujarat",
-  description:
-    "Licensed electrician in Ahmedabad & Surat. Residential, commercial & solar installations. Safety certified. WhatsApp: +91 98989 77777",
-  keywords:
-    "electrician Ahmedabad, solar installation Gujarat, electrical contractor Surat, licensed electrician near me, EV charger installation Ahmedabad",
+  title: "Professional Services | India & Australia",
+  description: "Premium professional services delivered with excellence.",
 };
 
 export default function RootLayout({
@@ -26,8 +12,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="bg-[#f8fafc] antialiased">{children}</body>
+    <html lang="en">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
